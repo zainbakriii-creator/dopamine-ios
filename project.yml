@@ -1,0 +1,22 @@
+name: Dopamine
+options:
+  bundleIdPrefix: com.dopamine.center
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  Dopamine:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: Dopamine
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.dopamine.center.app
+        INFOPLIST_FILE: Dopamine/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
